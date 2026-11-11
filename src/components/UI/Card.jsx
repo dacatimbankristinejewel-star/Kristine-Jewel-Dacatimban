@@ -1,10 +1,10 @@
-function Card({name, description})
+export default function Card({ name, description }) 
 {
-    return(
+    return (
         <>
             <h1>{name}</h1>
             <p>{description}</p>
         </>
     );
+
 }
-export default Card;
